@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://liranraz99-netizen.github.io/razore-soil-gas/sitemap.xml
+Sitemap: https://liranraz99-netizen.github.io/razore-soil-gas/image-sitemap.xml
