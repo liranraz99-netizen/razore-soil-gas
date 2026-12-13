@@ -326,3 +326,5 @@ body{padding-bottom:84px}
 .illu{margin:1.2rem 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem}.illu img{width:100%;height:auto;display:block}.illu figcaption{margin-top:.4rem}
 .sample-doc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem}
 @media (max-width:860px){.hero-art{order:2}}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
